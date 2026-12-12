@@ -1,0 +1,9 @@
+.gradle/
+build/
+bin/
+.vscode/
+*.wpilog
+ctre_sim/
+simgui*.json
+networktables.json
+logs/
